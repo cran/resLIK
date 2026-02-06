@@ -1,0 +1,5 @@
+export(reslik)
+export(tcs)
+export(agreement)
+export(rlcs_control)
+importFrom(utils, modifyList)
